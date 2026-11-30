@@ -168,13 +168,13 @@ The entire public interface is exposed through `IModem`, defined in [softmodem.h
 
 | Method | Purpose |
 |---|---|
-| `Create()` | Creates a modem using the specified standard and audio device preferences. |
-| `Start()` | Starts modem operation in the specified role. |
-| `Online()` | Reports whether a remote carrier is detected. |
-| `Send()` | Submits a buffer of bytes for transmission. |
-| `Receive()` | Retrieves received bytes, optionally using a block-processing callback. |
-| `Stop()` | Stops modem operation. |
-| `Release()` | Stops operation and releases the modem's resources. |
+| `Create()` | Creates a modem using the specified standard and audio device preferences |
+| `Start()` | Starts modem operation in the specified role |
+| `Online()` | Reports whether a remote carrier is detected |
+| `Send()` | Submits a buffer of bytes for transmission |
+| `Receive()` | Retrieves received bytes, optionally using a block-processing callback |
+| `Stop()` | Stops modem operation |
+| `Release()` | Stops operation and releases the modem's resources |
 
 ### Receive-block processing
 
@@ -184,9 +184,9 @@ The callback interface provides three possible responses:
 
 | Response | Meaning |
 |---|---|
-| `ContinueBlock` | Continue collecting bytes. |
-| `EndBlock` | Complete the current receive operation. |
-| `DiscardBlock` | Discard the current block. |
+| `ContinueBlock` | Continue collecting bytes |
+| `EndBlock` | Complete the current receive operation |
+| `DiscardBlock` | Discard the current block |
 
 ## softerm
 
@@ -212,11 +212,11 @@ Modern voice communications systems frequently apply noise suppression, echo can
 
 For best results:
 
-- Disable audio enhancements and noise suppression where possible.
-- Avoid clipping and excessive signal levels.
-- Prefer unprocessed audio paths.
-- Use direct audio connections when practical.
-- Verify that both endpoints are using complementary modem roles.
+- Disable audio enhancements and noise suppression where possible
+- Avoid clipping and excessive signal levels
+- Prefer unprocessed audio paths
+- Use direct audio connections when practical
+- Verify that both endpoints are using complementary modem roles
 
 Compatibility with particular telephone networks, voice-over-IP services, or wireless communications systems depends on the characteristics of their audio paths. It's messy out there, folks.
 
