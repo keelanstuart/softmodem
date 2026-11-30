@@ -201,9 +201,11 @@
     <ClCompile Include="Source\dllmain.cpp" />
     <ClCompile Include="Source\Modem_Base.cpp" />
     <ClCompile Include="Source\Modem_Bell103.cpp" />
-    <ClCompile Include="Source\Modem_SR71.cpp" />
     <ClCompile Include="Source\pch.cpp">
       <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|Win32'">Create</PrecompiledHeader>
+      <PrecompiledHeader Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Create</PrecompiledHeader>
     </ClCompile>
     <ClCompile Include="Source\RingBuffer.cpp" />
     <ClCompile Include="Source\ToneRecognizer.cpp" />

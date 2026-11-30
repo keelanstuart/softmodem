@@ -68,8 +68,5 @@
     <ClCompile Include="Source\Modem_Bell103.cpp">
       <Filter>Source Files</Filter>
     </ClCompile>
-    <ClCompile Include="Source\Modem_SR71.cpp">
-      <Filter>Source Files</Filter>
-    </ClCompile>
   </ItemGroup>
 </Project>
