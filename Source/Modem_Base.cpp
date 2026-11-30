@@ -26,8 +26,8 @@ Modem::Modem(OutputDeviceIdx oidx, InputDeviceIdx iidx) : m_RxBytes(4096, nullpt
 	m_DeviceConfig.playback.format		= ma_format_f32;
 	m_DeviceConfig.playback.channels	= 1;
 
-	if ((oidx != -1) && (oidx < playback_count))
-		m_DeviceConfig.capture.pDeviceID = &capture_devices[oidx].id;
+	if ((iidx != -1) && (iidx < capture_count))
+		m_DeviceConfig.capture.pDeviceID = &capture_devices[iidx].id;
 	else
 		m_DeviceConfig.capture.pDeviceID = nullptr;
 
