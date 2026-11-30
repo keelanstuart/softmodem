@@ -38,6 +38,9 @@ So the brainstorming began. What <i>do</i> we have? Computers. Sound cards. Cell
 
 I experimented with breadboarding a custom, double-headed TRRS cable that could swap the lines on the other end... that is, microphones tied to output lines... and ended up with a much dumber solution... and more heartbreak, since cell devices seem to squelch sine waves around the 1KHz range. Consequently, we still don't know what's picking up. We don't know what remains of Spaceborn. Maybe we'll find out some day.
 
+![First prototype - my phone did not recognize it as a headset, no matter what I tried](images/softmodem_cable_bbproto.jpg)
+![Second prototype - my really dumb acoustic coupling with earbuds](images/softmodem_cable_acproto.jpg)
+
 Still, softmodem was a great learning opportunity and got me interested in writing audio software - and that led to the development of Possum, my DAW.
 
 ## Currently supported modem standard(s)
