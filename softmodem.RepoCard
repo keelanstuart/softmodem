@@ -1,0 +1,21 @@
+{
+  "name": "Softmodem",
+  "tagline": "Your sound card - it's a modem!",
+  "glyph": ")",
+  "glyphFontFamily": "Wingdings",
+  "glyphFontSize": 48,
+  "glyphWeight": "180",
+  "glyphColor": "foreground",
+  "glyphAsPath": true,
+  "screenshots": ["images/softmodem_cable_bbproto.jpg"],
+  "background": "#321132",
+  "foreground": "#E6EDF3",
+  "accent": "#A080A0",
+  "accent2": "#201020",
+  "holdSeconds": 4,
+  "transitionSeconds": 0.8,
+  "fit": "cover",
+  "animation": "fade",
+  "borderWidth": 6,
+  "output": "softmodem.RepoCard.svg"
+}
